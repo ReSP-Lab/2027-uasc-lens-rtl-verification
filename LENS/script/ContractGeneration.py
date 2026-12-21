@@ -15,8 +15,7 @@ import YosysTemplate.yosys as yosys_script
 
 
 # Configurations whose file name starts with one of these prefixes are not allowed to run
-BLOCKED_CONFIG_PREFIXES = ()
-# BLOCKED_CONFIG_PREFIXES = ("UASC", "Pitfalls")
+BLOCKED_CONFIG_PREFIXES = ("UASC", "Pitfalls")
 
 
 # def ContractGeneration_main(argv=None):
