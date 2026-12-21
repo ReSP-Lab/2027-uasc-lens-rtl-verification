@@ -1,0 +1,40 @@
+
+[options]
+mode prove
+
+#vcd_sim on
+aigsmt none
+
+
+[engines]
+aiger rIC3
+
+[script]
+plugin -i slang 
+read_slang -D FORMAL --allow-use-before-declare FI_Verif.v cpu_ooo.v decode.v execute.v memd.v memi.v param.v renameTable.v rf.v rob_nda.v 
+hierarchy -top miter_cpu_ooo
+proc -norom -noopt
+flatten 
+async2sync
+dffunmap
+opt_clean
+opt_merge
+check
+
+write_verilog out_rIC3.v
+
+
+
+
+[files]
+
+simpleooo/FI_Verif.v 
+simpleooo/cpu_ooo.v 
+simpleooo/decode.v 
+simpleooo/memd.v 
+simpleooo/memi.v 
+simpleooo/param.v 
+simpleooo/renameTable.v 
+simpleooo/rf.v
+simpleooo/rob_nda.v
+simpleooo/execute.v 
