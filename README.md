@@ -3,7 +3,7 @@
 
 # LENS: Leakage-contract Evaluation and aNalysis Suite
 
-<LENS> is a tool for verifying whether a processor design, written in (System)Verilog, satisfies a given Seq-CT leakage contract.
+LENS is a tool for verifying whether a processor design, written in (System)Verilog, satisfies a given Seq-CT leakage contract.
 
 LENS builds a two-copy product circuit (miter) of the design, assumes the contract, and checks that the attacker observations (commit timing, load addresses, ...) cannot diverge.
 
